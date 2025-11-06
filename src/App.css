@@ -1,0 +1,142 @@
+/* 🌈 General Layout */
+body, html, .app-container {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to bottom right, #f8fbff, #d9e7ff);
+  color: #333;
+}
+
+/* Centering all pages */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Headings */
+h1 {
+  font-size: 2.5rem;
+  color: #004aad;
+  margin-bottom: 10px;
+}
+h2 {
+  font-size: 2rem;
+  color: #004aad;
+  margin-bottom: 15px;
+}
+
+/* Paragraphs */
+p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* 🌟 Button Styles */
+.button-group {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  text-decoration: none;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-blue {
+  background-color: #007bff;
+}
+.btn-blue:hover {
+  background-color: #005ecb;
+}
+
+.btn-green {
+  background-color: #28a745;
+}
+.btn-green:hover {
+  background-color: #1e7e34;
+}
+
+/* 🌼 Form Cards */
+.form-card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 400px;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0,123,255,0.5);
+}
+
+/* Links */
+.link-text {
+  color: #007bff;
+  text-decoration: none;
+}
+.link-text:hover {
+  text-decoration: underline;
+}
+
+/* 🌸 Info Cards (Student & Teacher Pages) */
+.info-card {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 500px;
+}
+
+.info-card h2 {
+  margin-bottom: 15px;
+}
+
+/* 🎨 Page-specific colors */
+.welcome-page {
+  background: linear-gradient(to bottom right, #eef5ff, #d6e4ff);
+}
+.login-page {
+  background: linear-gradient(to bottom right, #eaf1ff, #d7e3ff);
+}
+.signup-page {
+  background: linear-gradient(to bottom right, #e8fff2, #d1f7de);
+}
+.student-page {
+  background: linear-gradient(to bottom right, #eef6ff, #cfe3ff);
+}
+.teacher-page {
+  background: linear-gradient(to bottom right, #fff3e6, #ffe0c7);
+}
+.btn-red {
+  background-color: #dc3545;
+}
+.btn-red:hover {
+  background-color: #b02a37;
+}
